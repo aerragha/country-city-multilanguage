@@ -1,6 +1,6 @@
 # country-city-multilanguage
 
-An offline country and city list for JavaScript and TypeScript with names in **English, French and Arabic**. Use it to fill a country dropdown, show cities for the selected country, or display a place name in the user's language. The package bundles 229 country and territory entries and 74,158 city entries as JSON. Lookups are synchronous and work without an API key or network connection.
+An offline country and city list for JavaScript and TypeScript with names in **English, French and Arabic**. Use it to fill a country dropdown, show cities for the selected country, or display a place name in the user's language. The package bundles 230 country and territory entries and 74,178 city entries as JSON. Lookups are synchronous and work without an API key or network connection.
 
 [View the package on npm](https://www.npmjs.com/package/country-city-multilanguage)
 
