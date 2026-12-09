@@ -1,17 +1,19 @@
 {
   "name": "country-city-multilanguage",
-  "version": "2.0.1",
-  "description": "A package providing multilingual country and city data (English, French, and Arabic).",
+  "version": "2.0.2",
+  "description": "Offline country and city lists with English, French and Arabic names for JavaScript and TypeScript. Look up countries and filter cities by country.",
   "main": "dist/index.js",
-  "types": "dist/types/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc",
-    "test": "jest",
-    "lint": "eslint ."
+    "pretest": "npm run build",
+    "test": "node --test",
+    "lint": "oxlint --deny-warnings src tests",
+    "prepack": "npm run build"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/aerragha/country-city-multilanguage.git"
+    "url": "git+https://github.com/aerragha/country-city-multilanguage.git"
   },
   "keywords": [
     "country",
@@ -25,22 +27,23 @@
     "localization",
     "i18n",
     "translation",
-    "data"
+    "data",
+    "country-list",
+    "city-list",
+    "cities-by-country",
+    "multilingual",
+    "typescript"
   ],
   "author": "Erraghay Ayoub",
   "license": "MIT",
   "devDependencies": {
-    "@types/jest": "^30.0.0",
-    "eslint": "^7.0.0",
-    "jest": "^29.0.0",
-    "ts-jest": "^29.4.0",
-    "typescript": "^4.0.0"
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2"
   },
   "files": [
-    "dist",
-    "data"
+    "dist"
   ],
-  "homepage": "https://www.npmjs.com/package/country-city-multilanguage",
+  "homepage": "https://github.com/aerragha/country-city-multilanguage#readme",
   "bugs": {
     "url": "https://github.com/aerragha/country-city-multilanguage/issues"
   }
