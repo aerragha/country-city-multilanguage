@@ -1,6 +1,6 @@
 {
   "name": "country-city-multilanguage",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Offline country and city lists with English, French and Arabic names for JavaScript and TypeScript. Look up countries and filter cities by country.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
