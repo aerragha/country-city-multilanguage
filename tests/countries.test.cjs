@@ -17,3 +17,16 @@ describe('countries module', () => {
         assert.equal(getCountryByLabel('NonExistentCountry'), undefined);
     });
 });
+
+it('should include Palestine between Pakistan and Panama', () => {
+    assert.deepStrictEqual(getCountryByLabel('palestine'), {
+        label: 'Palestine',
+        label_ar: 'فلسطين',
+        label_fr: 'Palestine'
+    });
+    const countries = getCountries();
+    const index = countries.findIndex(country => country.label === 'Palestine');
+    assert.equal(countries[index - 1].label, 'Pakistan');
+    assert.equal(countries[index + 1].label, 'Panama');
+    assert.ok(countries.every((country, i) => i === 0 || countries[i - 1].label < country.label));
+});

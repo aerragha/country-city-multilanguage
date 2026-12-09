@@ -32,3 +32,14 @@ describe('cities module', () => {
         assert.equal(getCityByLabel('NonExistentCountry', 'AnyCity'), undefined);
     });
 });
+
+it('should include Palestinian cities with multilingual labels', () => {
+    assert.equal(getCitiesByCountry('Palestine').length, 20);
+    assert.deepStrictEqual(getCityByLabel('Palestine', 'gaza'), {
+        label: 'Gaza',
+        label_ar: 'غزة',
+        label_fr: 'Gaza'
+    });
+    assert.equal(getCityByLabel('Palestine', 'Jerusalem').label_ar, 'القدس');
+    assert.ok(getCityByLabel('Israel', 'Jerusalem'));
+});
